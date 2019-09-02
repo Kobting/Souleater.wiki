@@ -29,4 +29,4 @@ These are the moves that the summoned minion soul will have. They are defined in
 |HEAL|Move to self heal equal to amount|
 |WEAKEN|Move to apply weaken to random enemy equal to amount|
 |VULNERABLE|Move to apply vulnerability to random enemy equal to amount|
-|CUSTOM||
+|CUSTOM|Custom move that is defined in code and looked up using id|
