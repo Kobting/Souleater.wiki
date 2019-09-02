@@ -43,3 +43,20 @@ public void receiveEditStrings() {
     SoulMapper.addSouls("kobting/souleatertest/souleater-souls.json");
 }
 ```
+**NOTE:** By default the first file to load in a soul for a monster is kept over all others. If you want to change this behavior you need to pass in a `SoulMapper.SoulReplacer` as a second parameter to `SoulMapper#addSouls`
+
+Example: 
+```java
+@Override
+public void receiveEditStrings() {
+    //Path to your souls.json file
+    SoulMapper.addSouls("kobting/souleatertest/souleater-souls.json", new SoulMapper.SoulReplacer() {
+        @Override
+        public boolean allowReplacing(Soul soul) {
+            //This would allow for only replacing a specific monster
+            //PLEASE avoid always returning true from this method
+            return soul.getMonsterId().equals("someId");
+        }
+    });
+}
+```
