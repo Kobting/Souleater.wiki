@@ -36,6 +36,7 @@ Souls are used to define minions summoned from SoulCards which are received from
 }
 ```
 ### Code
+Adding souls should be done in the `receiveEditStrings` method from BaseMods `EditStringsSubscriber` which is normally done in the class marked as `@SpireInitializer`
 ```java
 @Override
 public void receiveEditStrings() {
