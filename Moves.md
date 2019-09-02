@@ -4,7 +4,7 @@ These are the moves that the summoned minion soul will have. They are defined in
 ## Strings
 |Field|Description|Optional|
 |-----|-----------|--------|
-|type|Type of move|false|
+|[type](https://github.com/Kobting/Souleater/wiki/Moves#types)|Type of move|false|
 |amount|Damage or magic number for the move|false (unless CUSTOM for type)|
 |id|Id for the move|true (unless CUSTOM for type)|
 ```json
