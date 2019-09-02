@@ -37,8 +37,9 @@ Souls are used to define minions summoned from SoulCards which are received from
 ```
 ### Code
 ```java
-override fun receiveEditStrings() {
+@Override
+public void receiveEditStrings() {
     //Path to your souls.json file
-    SoulMapper.addSouls("kobting/localization/eng/souleater-souls.json")
+    SoulMapper.addSouls("kobting/souleatertest/souleater-souls.json");
 }
 ```
