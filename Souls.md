@@ -8,7 +8,7 @@ Souls are used to define minions summoned from SoulCards which are received from
 |image|path to the image for your monster|true (if no atlas and json)|
 |atlas|path to the skeleton atlas of the monster|true (if texture defined) false(if json defined)|
 |json|path to the skeleton json of the monster|true(if texture defined) false(if atlas defined)|
-|moves|array of defined moves for summoned minion|true|
+|[moves](https://github.com/Kobting/Souleater/wiki/Moves)|array of defined moves for summoned minion|true|
 ```json
 {
   "souls" : [
